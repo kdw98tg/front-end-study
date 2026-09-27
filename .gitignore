@@ -1,0 +1,38 @@
+📦 의존성 폴더 (가장 중요)
+
+node_modules/
+.pnp
+.pnp.js
+
+⚙️ 환경 변수 파일 (보안)
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+🏗️ 빌드 결과물
+
+dist/
+build/
+.next/
+out/
+
+📜 에러 로그
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+💻 OS 및 에디터 관련 파일
+
+.DS_Store
+.vscode/
+.idea/
+*.suo
+.ntvs
+*.njsproj
+*.sln
+*.sw?
