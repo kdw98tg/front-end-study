@@ -1,0 +1,14 @@
+{
+  "name": "ts-book-typescript-textbook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "typecheck:watch": "tsc --noEmit --watch",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "5.0.4"
+  }
+}
