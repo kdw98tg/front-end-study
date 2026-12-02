@@ -1,9 +1,12 @@
 import React from "react";
 
-export type ThemeContextType = {
+export type Theme = {
   theme: "light" | "dark";
+  toggleTheme: () => void;
 };
 
-export const ThemeContext = React.createContext<ThemeContextType | undefined>(
-  undefined,
-);
+//undefined도 같이 선언하는 이유는 나중에 빼먹었는지 체크하기 위해서임
+export const ThemeContext = React.createContext<Theme>({
+  theme: "light",
+  toggleTheme: () => {},
+});
