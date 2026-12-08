@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/kdw98tg/Documents/github/front-end-study/react/react-anti-patterns/weather-app",
+  "configFile": null,
+  "mode": "development",
+  "pid": 38824,
+  "startTime": "darwin:Tue Dec  8 02:12:36 2026",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
